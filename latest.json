@@ -1,0 +1,20 @@
+{
+    "schema_version":  1,
+    "addon":  "AccountLegacy",
+    "version":  "0.9.7",
+    "released_at":  "2026-08-21T02:28:21Z",
+    "archive":  {
+                    "url":  "https://github.com/Cyber-Ray23/account-legacy-releases/releases/download/v0.9.7/AccountLegacy-0.9.7.zip",
+                    "sha256":  "c2fe930518b4097f8cd1d746d95c646ed3f8f8ad40fd317fe2811162713e0539",
+                    "size_bytes":  118101
+                },
+    "release_page_url":  "https://github.com/Cyber-Ray23/account-legacy-releases/releases/tag/v0.9.7",
+    "patch_notes_url":  "https://github.com/Cyber-Ray23/account-legacy-releases/releases/tag/v0.9.7",
+    "minimum_updater_version":  "1.0.0",
+    "updater":  {
+                    "version":  "1.0.0",
+                    "url":  "https://github.com/Cyber-Ray23/account-legacy-releases/releases/download/v0.9.7/AccountLegacyUpdater.exe",
+                    "sha256":  "7f7784018ec55f8b2550b9cb3887fa83b4bdfa767c8533e1abf7abe1db956862",
+                    "size_bytes":  51670477
+                }
+}
